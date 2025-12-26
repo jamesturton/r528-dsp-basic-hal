@@ -1,0 +1,7 @@
+*.o
+*.a
+*.d
+*.dis
+*.elf
+*.bin
+*.map
